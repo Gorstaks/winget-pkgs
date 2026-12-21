@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Gorstaks.GnyidaDiagnostics
+PackageVersion: 4.2.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: Gnyida.Diagnostics.exe
+  PortableCommandAlias: gnyida-diagnostics
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Gorstaks/Gnyida/releases/download/v4.2.0/GnyidaDiagnostics-4.2.0.zip
+  InstallerSha256: 8C1EAA285F4CFF33AD59EFFACFBEEF4DFF83C7819B72B0FC3707B2F31471008E
+ManifestType: installer
+ManifestVersion: 1.28.0
